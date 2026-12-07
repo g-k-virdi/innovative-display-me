@@ -13,7 +13,7 @@ const workExperienceData = [
   },
   {
     title: "Intern, Datajoins",
-    company: "Remote · Full-time",
+    company: "Remote",
     period: "June 2025 – December 2025",
     responsibilities: [
       "Built KPI dashboards that made complex data accessible to non-technical users, supporting day-to-day, data-driven decisions.",
