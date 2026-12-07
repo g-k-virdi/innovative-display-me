@@ -3,6 +3,7 @@ import { Download, GraduationCap, Briefcase, Wrench } from "lucide-react";
 import Skills from "./Skills";
 import Experience from "./Experience";
 import Education from "./Education";
+import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 const About = () => {
   const scrollToSection = (id: string) => {
@@ -71,7 +72,7 @@ const About = () => {
           </div>
 
           <div className="flex justify-center pt-2">
-            <a href="/resume.pdf" download="Gurleen_Virdi_Resume.pdf">
+            <a href={resumeAsset.url} download="Gurleen_Kaur_Virdi_Resume.pdf">
               <Button 
                 size="lg"
                 className="bg-accent text-accent-foreground hover:bg-accent/90 px-8"
