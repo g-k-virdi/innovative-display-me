@@ -2,15 +2,13 @@ import { Circle, MapPin, Calendar, Building2 } from "lucide-react";
 
 const workExperienceData = [
   {
-    title: "Business Intelligence Analyst, Naryant",
+    title: "Junior Business Intelligence Analyst, Naryant",
     company: "Oakville, ON · Hybrid",
     period: "October 2026 – Present",
     responsibilities: [
-      "Design Power BI dashboard wireframes based on business requirements.",
-      "Research the organization and its stakeholders to understand context and needs.",
-      "Prepare stakeholder interview guides to structure discovery conversations.",
-      "Develop project kick-off presentations to align teams on scope and next steps.",
-      "Learn about the SPEC framework and its applications.",
+      "Design Power BI dashboard wireframes.",
+      "Conduct stakeholder research and prepare interview guides.",
+      "Develop project kick-off presentations and support discovery.",
     ],
   },
   {
