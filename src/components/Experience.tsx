@@ -2,12 +2,15 @@ import { Circle, MapPin, Calendar, Building2 } from "lucide-react";
 
 const workExperienceData = [
   {
-    title: "UX Designer (Volunteer), 65square",
-    company: "Remote · Part-time",
-    period: "August 2025 – Present",
+    title: "Business Intelligence Analyst, Naryant",
+    company: "Oakville, ON · Hybrid",
+    period: "October 2026 – Present",
     responsibilities: [
-      "Research and wireframe app features for a non-profit organization using Figma.",
-      "Participate in weekly design reviews and present progress updates.",
+      "Design Power BI dashboard wireframes based on business requirements.",
+      "Research the organization and its stakeholders to understand context and needs.",
+      "Prepare stakeholder interview guides to structure discovery conversations.",
+      "Develop project kick-off presentations to align teams on scope and next steps.",
+      "Learn about the SPEC framework and its applications.",
     ],
   },
   {
@@ -25,6 +28,14 @@ const workExperienceData = [
 ];
 
 const extracurricularsData = [
+  {
+    title: "UX Designer (Volunteer), 65square",
+    role: "",
+    organization: "Remote · Part-time",
+    period: "August 2025 – Present",
+    description:
+      "Research and wireframe app features for a non-profit organization using Figma. Participate in weekly design reviews and present progress updates.",
+  },
   {
     title: "Director of Design & Marketing, UTESCA",
     role: "",
@@ -113,7 +124,7 @@ const Experience = () => {
         {/* Extracurriculars */}
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-8">
-            Leadership and Activities
+            Extracurriculars
           </h3>
 
           <div className="space-y-0">
